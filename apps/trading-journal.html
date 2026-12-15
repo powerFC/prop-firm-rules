@@ -3,25 +3,34 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Free Crypto Trading Journal App | FuturesEdge</title>
-<meta name="description" content="FuturesEdge Trading Journal for Android and iPhone. Track P&amp;L, win rate, R-multiples and trading patterns privately on your device.">
+<title>Private Trading Journal for Stocks, Crypto, Futures &amp; Forex | FuturesEdge</title>
+<meta name="description" content="Keep a private trading journal on your phone. Explore 1,000 sample trades, test a rule and compare Basic and Pro for Android. Also available on iPhone.">
 <link rel="canonical" href="https://futuresedgetrade.app/apps/trading-journal.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Free Crypto Trading Journal App | FuturesEdge">
-<meta property="og:description" content="Available for Android and iPhone. Track your performance and find patterns in your trading — privately on your device.">
+<meta property="og:title" content="FuturesEdge Trading Journal | Private by design">
+<meta property="og:description" content="What if you stopped after two losses? Test a rule on 1,000 sample trades and see how the results change.">
+<meta property="og:image" content="https://futuresedgetrade.app/assets/products/journal-icon.png">
 <meta property="og:url" content="https://futuresedgetrade.app/apps/trading-journal.html">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="../css/style.css?v=20261016-cards">
+<link rel="stylesheet" href="../css/journal.css?v=20261215">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "FuturesEdge Trading Journal",
   "applicationCategory": "FinanceApplication",
-  "operatingSystem": ["Android", "iOS"],
+  "operatingSystem": [
+    "Android",
+    "iOS"
+  ],
   "url": "https://futuresedgetrade.app/apps/trading-journal.html",
-  "downloadUrl": ["https://play.google.com/store/apps/details?id=com.elitetrendhub.journal", "https://apps.apple.com/app/id6806912826"],
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  "downloadUrl": [
+    "https://play.google.com/store/apps/details?id=com.elitetrendhub.journal",
+    "https://apps.apple.com/app/id6806912826"
+  ],
+  "description": "A private trading journal for stocks, crypto, futures and forex. Log and review trades on your device.",
+  "image": "https://futuresedgetrade.app/assets/products/journal-icon.png"
 }
 </script>
 <script type="application/ld+json">
@@ -31,30 +40,49 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Does my trade data ever leave my device?",
-      "acceptedAnswer": { "@type": "Answer", "text": "No. FuturesEdge Trading Journal is private by design — there's no account, no login and no cloud sync. Everything you log is stored locally on your device, and uninstalling the app removes everything." }
+      "name": "Where are my trades stored?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "FuturesEdge stores trades, notes and attached charts on your device and analyses them locally. You don’t need a FuturesEdge account, broker password or exchange API key. Your device’s backup settings may apply. You decide where to save exports and backups."
+      }
     },
     {
       "@type": "Question",
-      "name": "Which exchanges can I import trade history from?",
-      "acceptedAnswer": { "@type": "Answer", "text": "14 exchanges via CSV or XLSX import, including Binance, Bybit, OKX, Bitget, MEXC, Kraken, Coinbase, KuCoin and Gate.io." }
+      "name": "Can I try the journal before paying?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The demo in version 1.1.3 for Android uses 1,000 sample stock trades. No payment or subscription is required to explore it. Choose Basic or Pro to keep a personal journal. The demo stays separate from your own trades."
+      }
     },
     {
       "@type": "Question",
-      "name": "What is included for free?",
-      "acceptedAnswer": { "@type": "Answer", "text": "On iPhone, trade logging and exchange import are free. On Android, log up to 20 trades free; Premium unlocks unlimited logging and exchange import. See the Android app for current purchase options and local pricing." }
+      "name": "Which files can I import with Android Pro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Import up to a year in one file. Supported reports include CSV and Excel exports from exchanges such as Binance, Bybit, OKX and Kraken, plus selected reports from Interactive Brokers, Trading 212, Webull, Robinhood, TradingView Paper Trading and MetaTrader 4 and 5. For other CSV layouts, match the columns and save the mapping for next time."
+      }
     },
     {
       "@type": "Question",
-      "name": "Can I get my data out of the app?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Yes — export anytime as CSV or PDF, and use backup/restore to move your journal between devices." }
+      "name": "How do I move my journal to another phone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use Backup in More and save the file somewhere private before changing phones or uninstalling the app. Use Restore on the new device. A backup includes your trades, settings and attached charts. CSV exports are useful for spreadsheets, and Android Pro also includes PDF reports."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What’s available on iPhone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On iPhone, trade logging and exchange imports are free. The demo, plan comparison and screenshots on this page describe version 1.1.3 of the Android app. Features vary by platform."
+      }
     }
   ]
 }
 </script>
 </head>
-<body>
-
+<body class="journal">
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="../index.html">FuturesEdge</a>
@@ -70,96 +98,123 @@
 </header>
 
 <main class="wrap">
-  <a class="back-link" href="../index.html#apps">← All apps</a>
-  <h1>Free Trading Journal App for Crypto, Futures and Forex</h1>
-  <p class="lede">
-    FuturesEdge Trading Journal is a private, on-device trading journal for crypto, futures and
-    forex traders who want to understand their performance and improve. Stop guessing why you
-    win or lose — log every trade, review your stats, and find the patterns in your own
-    trading, all stored locally on your device.
-  </p>
+  <section class="intro" aria-labelledby="journal-title">
+    <div>
+      <p class="identity"><img src="../assets/products/journal-icon.png" alt="" width="42" height="42">FuturesEdge Trading Journal</p>
+      <h1 id="journal-title">Your trades.<br><span>Kept private.</span></h1>
+      <p class="intro-copy">Log stocks, crypto, futures and forex on your phone. Your journal stays local, with no FuturesEdge sign-up or broker login.</p>
+      <p class="platform">Explore the free Android demo with 1,000 sample trades. Choose Basic or Pro for your own journal. On iPhone, logging and exchange imports are free.</p>
+      <div class="store-links"><a class="cta-btn" href="https://play.google.com/store/apps/details?id=com.elitetrendhub.journal&amp;utm_source=website&amp;utm_medium=app_page&amp;utm_campaign=journal_page_top&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dapp_page%26utm_campaign%3Djournal_page_top">Google Play ↗</a>
+    <a class="cta-btn" href="https://apps.apple.com/app/id6806912826?ct=website_journal&amp;mt=8">App Store ↗</a></div>
+      <a class="compare" href="#plans">Compare Android plans ↓</a>
+    </div>
+    <div class="replay">
+      <p class="eyebrow">What If &nbsp; / &nbsp; Interactive demo</p>
+      <h2>Would one rule change your year?</h2>
+      <p>Pick a rule to replay 1,000 sample stock trades.</p>
+      <fieldset>
+        <legend>Choose a trading rule</legend>
+        <input type="radio" id="rule-stop" name="rule" checked aria-describedby="result-stop">
+        <label for="rule-stop">Stop after 2 losses</label>
+        <div class="result" id="result-stop">
+          <div class="totals"><span>All trades<strong>+$1,340.85</strong></span><span>With rule<strong>+$1,229.85</strong></span></div>
+          <img src="../assets/products/journal-stop.svg" width="508" height="154" alt="Cumulative net profit by trading day, with and without the rule">
+          <div class="axis"><span>Day 1</span><span>823 trades kept</span><span>Day 250</span></div>
+          <p>Stop for the day after two losses in a row. Profit fell by <b>$111.00</b> and maximum drawdown fell by <b>$426.40</b>.</p>
+        </div>
+        <input type="radio" id="rule-limit" name="rule" aria-describedby="result-limit">
+        <label for="rule-limit">3 per day</label>
+        <div class="result" id="result-limit">
+          <div class="totals"><span>All trades<strong>+$1,340.85</strong></span><span>With rule<strong>+$4,203.25</strong></span></div>
+          <img src="../assets/products/journal-limit.svg" width="508" height="154" alt="Cumulative net profit by trading day, with and without the rule">
+          <div class="axis"><span>Day 1</span><span>750 trades kept</span><span>Day 250</span></div>
+          <p>Keep only the first three trades each day. Profit rose by <b>$2,862.40</b> and maximum drawdown fell by <b>$311.25</b>.</p>
+        </div>
+        <input type="radio" id="rule-long" name="rule" aria-describedby="result-long">
+        <label for="rule-long">Long only</label>
+        <div class="result" id="result-long">
+          <div class="totals"><span>All trades<strong>+$1,340.85</strong></span><span>With rule<strong>+$437.20</strong></span></div>
+          <img src="../assets/products/journal-long.svg" width="508" height="154" alt="Cumulative net profit by trading day, with and without the rule">
+          <div class="axis"><span>Day 1</span><span>503 trades kept</span><span>Day 250</span></div>
+          <p>Keep only long trades. Profit fell by <b>$903.65</b> and maximum drawdown fell by <b>$389.05</b>.</p>
+        </div>
+        <input type="radio" id="rule-short" name="rule" aria-describedby="result-short">
+        <label for="rule-short">Short only</label>
+        <div class="result" id="result-short">
+          <div class="totals"><span>All trades<strong>+$1,340.85</strong></span><span>With rule<strong>+$903.65</strong></span></div>
+          <img src="../assets/products/journal-short.svg" width="508" height="154" alt="Cumulative net profit by trading day, with and without the rule">
+          <div class="axis"><span>Day 1</span><span>497 trades kept</span><span>Day 250</span></div>
+          <p>Keep only short trades. Profit fell by <b>$437.20</b> and maximum drawdown fell by <b>$350.35</b>.</p>
+        </div>
+      </fieldset>
+      <p class="note">Simulated history in USD. Results are illustrative.</p>
+    </div>
+  </section>
 
-  <div class="cta-card cta-card--app"><span class="promo-label">Your FuturesEdge app</span>
-    <h3>Get FuturesEdge Trading Journal</h3>
-    <p>iPhone: free trade logging and exchange import. Android: free for up to 20 trades; Premium unlocks unlimited logging and exchange import.</p>
-    <div class="store-links"><a class="cta-btn" href="https://play.google.com/store/apps/details?id=com.elitetrendhub.journal&amp;utm_source=website&amp;utm_medium=app_page&amp;utm_campaign=journal_page_top&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dapp_page%26utm_campaign%3Djournal_page_top">Get it on Google Play →</a>
-    <a class="cta-btn" href="https://apps.apple.com/app/id6806912826?ct=website_journal&amp;mt=8">Download on the App Store →</a></div>
+  <section class="block" aria-labelledby="inside">
+    <p class="eyebrow">Android app v1.1.3 &nbsp; / &nbsp; Pro</p>
+    <h2 id="inside">From your trade history to your habits</h2>
+    <p>Open a screenshot for a closer look. All three use the same sample journal.</p>
+    <div class="screens">
+      <figure>
+        <figcaption><h3>Import a year of trades</h3>Bring in a broker or exchange file and check the totals. The sample earned a profit despite winning only 46.2% of trades.</figcaption>
+        <a href="../assets/products/journal-year.webp"><img src="../assets/products/journal-year.webp" width="859" height="1570" loading="lazy" alt="Full import report showing 462 wins, 518 losses and 20 flat trades"></a>
+      </figure>
+      <figure>
+        <figcaption><h3>How long did you hold?</h3>Compare results by holding time, weekday, symbol or direction. Tap a group to see the trades behind it.</figcaption>
+        <a href="../assets/products/journal-hold.webp"><img src="../assets/products/journal-hold.webp" width="856" height="1570" loading="lazy" alt="Holding time breakdown showing positive net results only under 15 minutes"></a>
+      </figure>
+      <figure>
+        <figcaption><h3>Review your week</h3>Compare this week with the last one. Open a day, review individual trades or share a recap.</figcaption>
+        <a href="../assets/products/journal-week.webp"><img src="../assets/products/journal-week.webp" width="852" height="1564" loading="lazy" alt="Weekly recap with 20 trades and four profitable days out of five"></a>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="plans" aria-labelledby="plan-title">
+    <p class="eyebrow">Android app v1.1.3 &nbsp; / &nbsp; US pricing</p>
+    <h2 id="plan-title">Choose how you journal</h2>
+    <p>Explore the demo with sample trades for free. No payment or subscription required.</p>
+    <div class="plans">
+      <section>
+        <h3>Basic</h3>
+        <p class="price"><strong>$3.99</strong> once for lifetime access</p>
+        <ul>
+          <li>Unlimited manual entries, Quick Log, repeat trades and saved templates</li>
+          <li>Trade times, setups, emotions, notes and screenshots</li>
+          <li>Equity curve, trading calendar, weekday results and monthly goals</li>
+          <li>Position size calculator, CSV export, backup and restore</li>
+        </ul>
+      </section>
+      <section>
+        <h3>Pro</h3>
+        <p class="price"><strong>$6.99</strong> monthly, <strong>$29.99</strong> annually or <strong>$59.99</strong> lifetime</p>
+        <ul>
+          <li>Everything in Basic, plus broker and exchange imports</li>
+          <li>What If simulations and trading patterns on your own trades</li>
+          <li>Sessions, fees, rules, trading score and annual rewind</li>
+          <li>Weekly and monthly recaps, advanced filters, chart gallery and PDF reports</li>
+        </ul>
+      </section>
+    </div>
+    <p class="note">Google Play shows local prices at checkout. Monthly and annual plans renew automatically until cancelled in Google Play. Both lifetime options are one-time purchases.</p>
+  </section>
+
+  <section class="block questions" aria-labelledby="questions">
+    <h2 id="questions">Before you start</h2>
+    <details open><summary>Where are my trades stored?</summary><p>FuturesEdge stores trades, notes and attached charts on your device and analyses them locally. You don’t need a FuturesEdge account, broker password or exchange API key. Your device’s backup settings may apply. You decide where to save exports and backups.</p></details>
+    <details><summary>Can I try the journal before paying?</summary><p>The demo in version 1.1.3 for Android uses 1,000 sample stock trades. No payment or subscription is required to explore it. Choose Basic or Pro to keep a personal journal. The demo stays separate from your own trades.</p></details>
+    <details><summary>Which files can I import with Android Pro?</summary><p>Import up to a year in one file. Supported reports include CSV and Excel exports from exchanges such as Binance, Bybit, OKX and Kraken, plus selected reports from Interactive Brokers, Trading 212, Webull, Robinhood, TradingView Paper Trading and MetaTrader 4 and 5. For other CSV layouts, match the columns and save the mapping for next time.</p></details>
+    <details><summary>How do I move my journal to another phone?</summary><p>Use Backup in More and save the file somewhere private before changing phones or uninstalling the app. Use Restore on the new device. A backup includes your trades, settings and attached charts. CSV exports are useful for spreadsheets, and Android Pro also includes PDF reports.</p></details>
+    <details><summary>What’s available on iPhone?</summary><p>On iPhone, trade logging and exchange imports are free. The demo, plan comparison and screenshots on this page describe version 1.1.3 of the Android app. Features vary by platform.</p></details>
+    <p class="note">Google Play and RevenueCat handle Android purchases and access checks. <a href="../privacy/index.html">Read our privacy policy</a></p>
+  </section>
+  <div class="bottom">
+    <h2>FuturesEdge Trading Journal</h2>
+    <div class="store-links"><a class="cta-btn" href="https://play.google.com/store/apps/details?id=com.elitetrendhub.journal&amp;utm_source=website&amp;utm_medium=app_page&amp;utm_campaign=journal_page_bottom&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dapp_page%26utm_campaign%3Djournal_page_bottom">Google Play ↗</a>
+    <a class="cta-btn" href="https://apps.apple.com/app/id6806912826?ct=website_journal&amp;mt=8">App Store ↗</a></div>
   </div>
-
-  <h2>Why keep a trading journal at all</h2>
-  <p>
-    Most traders can tell you their last few trades from memory. Almost none can tell you their
-    actual win rate, their average R-multiple, or whether their Tuesday trades are quietly
-    losing money while their Friday trades carry the account. A spreadsheet can get you there,
-    eventually, if you keep it up — but most people don't. FuturesEdge Trading Journal exists to
-    make that record-keeping fast enough that you actually do it, and detailed enough that it
-    tells you something a memory can't: the patterns hiding in your own trading history.
-  </p>
-  <p>
-    It's built for crypto, futures and forex traders specifically — the entry, exit, size,
-    leverage and R-multiple fields all map to how leveraged and spot trading actually works,
-    rather than being a generic notes app with a P&amp;L column bolted on.
-  </p>
-
-  <h2>What's inside</h2>
-  <ul class="feature-list">
-    <li>Fast trade logging <span>Entry, exit, size, P&amp;L, R-multiple, setup and emotion tags, notes</span></li>
-    <li>Performance dashboard <span>Net P&amp;L, win rate, average R, profit factor, equity curve and monthly breakdowns</span></li>
-    <li>Insight tools <span>Day-of-week heatmap, R-multiple distribution, and win/loss patterns</span></li>
-    <li>Built-in position size calculator <span>Risk %, R:R, leverage cap and target levels, without leaving the journal</span></li>
-    <li>Import from 14 exchanges <span>Binance, Bybit, OKX, Bitget, MEXC, Kraken, Coinbase, KuCoin, Gate.io and more, via CSV/XLSX</span></li>
-    <li>Export your data anytime <span>CSV and PDF, plus full backup and restore</span></li>
-    <li>Monthly goal tracking <span>Set a target and watch progress alongside your real stats</span></li>
-  </ul>
-
-  <h2>Private by design</h2>
-  <p>
-    Your trades never leave your device. There's no account to create, no login screen, and no
-    cloud sync — all data is stored locally, and uninstalling the app removes everything with
-    it. For a niche where the app is asking you to record real money numbers, that's a genuine
-    feature rather than a limitation: nothing you log here can be breached, sold, or scraped,
-    because it was never sent anywhere in the first place.
-  </p>
-
-  <h2>Who it's for</h2>
-  <p>
-    Crypto and futures traders who want a simple, honest record of their trading — to spot
-    their best setups, cut their worst habits, and build consistency over time. If you've
-    outgrown "I think I'm profitable" and want the dashboard that actually proves or disproves
-    it, this is built for exactly that moment.
-  </p>
-
-  <h2>Screenshots</h2>
-  <div class="product-gallery"><figure><img src="../assets/products/journal-dashboard.jpg" alt="Performance dashboard" loading="lazy"><figcaption>Performance dashboard</figcaption></figure><figure><img src="../assets/products/journal-import.jpg" alt="Exchange history import" loading="lazy"><figcaption>Exchange history import</figcaption></figure></div><p class="cta-note">App previews. Displayed results are not a performance promise.</p>
-
-  <h2>Frequently asked questions</h2>
-  <h3>Does my trade data ever leave my device?</h3>
-  <p>No. FuturesEdge Trading Journal is private by design — there's no account, no login and no
-    cloud sync. Everything you log is stored locally on your device, and uninstalling the app
-    removes everything.</p>
-
-  <h3>Which exchanges can I import trade history from?</h3>
-  <p>14 exchanges via CSV or XLSX import, including Binance, Bybit, OKX, Bitget, MEXC, Kraken,
-    Coinbase, KuCoin and Gate.io.</p>
-
-  <h3>What is included for free?</h3><p>On iPhone, trade logging and exchange import are free. On Android, log up to 20 trades free; Premium unlocks unlimited logging and exchange import. See the Android app for current purchase options and local pricing.</p>
-
-  <h3>Can I get my data out of the app?</h3>
-  <p>Yes — export anytime as CSV or PDF, and use backup/restore to move your journal between
-    devices.</p>
-
-  <div class="cta-card cta-card--app"><span class="promo-label">Your FuturesEdge app</span>
-    <h3>Get FuturesEdge Trading Journal</h3>
-    <p>iPhone: free trade logging and exchange import. Android: free for up to 20 trades; Premium unlocks unlimited logging and exchange import.</p>
-    <div class="store-links"><a class="cta-btn" href="https://play.google.com/store/apps/details?id=com.elitetrendhub.journal&amp;utm_source=website&amp;utm_medium=app_page&amp;utm_campaign=journal_page_bottom&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dapp_page%26utm_campaign%3Djournal_page_bottom">Get it on Google Play →</a>
-    <a class="cta-btn" href="https://apps.apple.com/app/id6806912826?ct=website_journal&amp;mt=8">Download on the App Store →</a></div>
-  </div>
-
-  <p class="lede" style="font-size:13px;">
-    FuturesEdge is an independent app and is not affiliated with, endorsed by, or sponsored by
-    any exchange. This app is a journaling and record-keeping tool for educational purposes —
-    it does not provide financial, investment or trading advice. Trading involves risk.
-  </p>
+  <p class="note">FuturesEdge is independent of the exchanges and brokers listed. This journal is for record keeping and education. It does not provide financial advice. Simulated results do not predict future performance. Trading involves risk.</p>
 </main>
 
 <footer class="site-footer">
@@ -167,7 +222,7 @@
     <div class="footer-grid">
       <div class="footer-col">
         <div class="footer-brand">FuturesEdge</div>
-        <p class="footer-tagline">Focused tools for crypto, futures and forex traders.</p>
+        <p class="footer-tagline">Focused tools for stocks, crypto, futures and forex traders.</p>
       </div>
       <div class="footer-col">
         <h4>Site</h4>
