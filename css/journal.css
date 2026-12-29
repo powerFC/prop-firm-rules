@@ -95,7 +95,7 @@
 /* Keep the comparison near the top, including on phones. */
 .journal .intro-copy { margin-bottom: 12px; }
 .journal .platform { margin: 0 0 12px; }
-.privacy-line { font-size: 14px; color: var(--mint); margin: 0 0 22px; }
+.privacy-line { font-size: 16px; line-height: 1.5; color: var(--mint); margin: 0 0 16px; }
 .journal .compare + .note { margin-top: 2px; }
 .replay { scroll-margin-top: 10px; }
 .replay .eyebrow { margin: 0 0 8px; }
@@ -115,7 +115,8 @@
   .intro .identity { margin: 0; font-size: 14px; gap: 9px; }
   .identity img { width: 32px; height: 32px; }
   .journal .intro h1 { font-size: clamp(32px, 8.8vw, 48px); margin: -5px 0 0; text-wrap: balance; }
-  .intro .intro-copy, .intro .platform, .intro .privacy-line, .intro .compare, .intro .note { order: 1; margin: 0; padding: 0; }
+  .intro .privacy-line { margin: 0; font-size: 15px; }
+  .intro .intro-copy, .intro .platform, .intro .compare, .intro .note { order: 1; margin: 0; padding: 0; }
   .intro .store-links { display: none; }
   .intro .replay .note { margin: 10px 0 0; }
   .replay .next-step { gap: 8px; margin-top: 14px; }
