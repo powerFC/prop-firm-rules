@@ -11,10 +11,10 @@
 .journal h1, .journal h2 { letter-spacing: -.04em; line-height: 1.09; }
 .journal h2 { font-size: clamp(28px, 3.2vw, 40px); border: 0; padding: 0; margin: 0 0 14px; }
 .journal h3 { font-size: 21px; line-height: 1.2; margin: 0 0 10px; }
-.intro { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: clamp(30px, 5vw, 76px); padding: 68px 0; }
+.intro { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: clamp(30px, 5vw, 76px); padding: 38px 0 52px; }
 .identity { display: flex; gap: 12px; align-items: center; color: #dfe8fd; font-weight: 650; }
 .identity img { border-radius: 12px; }
-.journal h1 { font-size: clamp(46px, 5.65vw, 72px); margin: 25px 0 20px; }
+.journal h1 { font-size: clamp(42px, 4.75vw, 64px); margin: 25px 0 20px; }
 .journal h1 span, .journal .eyebrow, .totals span:last-child strong { color: var(--mint); }
 .intro-copy { color: #dfebfb; font-size: clamp(18px, 1.6vw, 21px); }
 .platform { font-size: 15px; margin: 16px 0 24px; }
@@ -90,4 +90,46 @@
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+}
+
+/* Keep the comparison near the top, including on phones. */
+.journal .intro-copy { margin-bottom: 12px; }
+.journal .platform { margin: 0 0 12px; }
+.privacy-line { font-size: 14px; color: var(--mint); margin: 0 0 22px; }
+.journal .compare + .note { margin-top: 2px; }
+.replay { scroll-margin-top: 10px; }
+.replay .eyebrow { margin: 0 0 8px; }
+.replay .result p { line-height: 1.45; }
+.replay .next-step { margin-top: 16px; display: flex; align-items: center; gap: 12px 18px; flex-wrap: wrap; }
+.replay .next-step p { margin: 0; font-size: 14px; flex: 1 1 145px; }
+.replay .next-step a:not(.cta-btn), .journal .note a, .journal .file-guide a { text-decoration: underline; text-underline-offset: 3px; }
+.journal .file-guide { margin-top: 22px; }
+.journal .file-guide h3 { margin-top: 20px; }
+.journal .file-guide li { margin-bottom: 10px; }
+.journal #formats { scroll-margin-top: 20px; }
+@media (max-width: 840px) {
+  .journal .site-header .wrap { padding-block: 10px; justify-content: space-between; }
+  .journal .site-nav a:nth-child(n+3) { display: none; }
+  .journal .intro { padding: 22px 0 30px; gap: 20px; }
+  .intro > div:first-child { display: contents; }
+  .intro .identity { margin: 0; font-size: 14px; gap: 9px; }
+  .identity img { width: 32px; height: 32px; }
+  .journal .intro h1 { font-size: clamp(32px, 8.8vw, 48px); margin: -5px 0 0; text-wrap: balance; }
+  .intro .intro-copy, .intro .platform, .intro .privacy-line, .intro .compare, .intro .note { order: 1; margin: 0; padding: 0; }
+  .intro .store-links { display: none; }
+  .intro .replay .note { margin: 10px 0 0; }
+  .replay .next-step { gap: 8px; margin-top: 14px; }
+  .replay fieldset { margin-top: 12px; }
+  .replay h2 { font-size: 22px; }
+  .replay .eyebrow { font-size: 10px; letter-spacing: .1em; }
+  .totals { margin-block: 8px; }
+  .replay .next-step p { text-align: center; }
+  .journal .intro .platform { line-height: 1.5; }
+}
+@media (max-width: 540px) {
+  .journal .intro { gap: 14px; }
+  .journal .replay { padding: 14px; border-radius: 18px; }
+  .replay .result p { font-size: 14px; }
+  .replay .axis { font-size: 11px; margin-bottom: 10px; }
+  .replay .next-step .cta-btn { width: 100%; }
 }
